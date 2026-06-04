@@ -1,5 +1,6 @@
 echo "# Test-Git-Beta-" >> README.md
 git init
+Make .gitignore
 git add README.md
 git commit -m "first commit"
 git branch -M main
